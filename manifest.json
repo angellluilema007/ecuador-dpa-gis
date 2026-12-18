@@ -1,0 +1,57 @@
+{
+  "name": "ecuador-dpa-gis",
+  "version": "1.0.0",
+  "generated_utc": "2026-12-18T15:48:56Z",
+  "crs": "EPSG:4326",
+  "source": "Provincias (24) y Cantones (221) homologados a DPA INEC + Censo MGN26 (INEC 2026)",
+  "layers": {
+    "provincias": {
+      "format": "FlatGeobuf",
+      "path": "data/provincias.fgb",
+      "crs": "EPSG:4326",
+      "features": 24,
+      "columns": [
+        "DPA_PROVIN",
+        "DPA_DESPRO",
+        "REGION",
+        "ISO3166_2",
+        "NUM_CANTON",
+        "NUM_PARROQ",
+        "AREA_KM2",
+        "POB_MGN26",
+        "VIV_MGN26",
+        "CENT_POB",
+        "EDIF_RES",
+        "DENS_KM2",
+        "OSM_ID"
+      ],
+      "size_bytes": 2546704,
+      "size_mb": 2.429,
+      "sha256": "029be6ede0b52e0cf3347e638fac800afbce5fcc6b28428f7e100f9413613914"
+    },
+    "cantones": {
+      "format": "FlatGeobuf",
+      "path": "data/cantones.fgb",
+      "crs": "EPSG:4326",
+      "features": 221,
+      "columns": [
+        "DPA_PROVIN",
+        "DPA_DESPRO",
+        "DPA_CANTON",
+        "DPA_DESCAN",
+        "REGION",
+        "NUM_PARROQ",
+        "AREA_KM2",
+        "POB_MGN26",
+        "VIV_MGN26",
+        "CENT_POB",
+        "EDIF_RES",
+        "DENS_KM2",
+        "OSM_ID"
+      ],
+      "size_bytes": 6864640,
+      "size_mb": 6.547,
+      "sha256": "5074d96693b455a4c958341f70bd9bed42c47483d26a19864bebebfedbec268f"
+    }
+  }
+}

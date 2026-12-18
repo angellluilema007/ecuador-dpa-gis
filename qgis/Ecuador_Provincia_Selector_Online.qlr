@@ -1,0 +1,679 @@
+<!DOCTYPE qgis-layer-definition>
+<qlr>
+  <layer-tree-group name="Provincia" expanded="1" checked="Qt::Checked" mutually-exclusive="1" mutually-exclusive-child="5">
+    <layer-tree-group name="01 - AZUAY" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_01_online" name="01 - AZUAY - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_01_online" name="01 - AZUAY - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="02 - BOLÍVAR" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_02_online" name="02 - BOLÍVAR - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_02_online" name="02 - BOLÍVAR - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="03 - CAÑAR" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_03_online" name="03 - CAÑAR - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_03_online" name="03 - CAÑAR - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="04 - CARCHI" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_04_online" name="04 - CARCHI - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_04_online" name="04 - CARCHI - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="05 - COTOPAXI" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_05_online" name="05 - COTOPAXI - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_05_online" name="05 - COTOPAXI - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="06 - CHIMBORAZO" expanded="1" checked="Qt::Checked">
+      <layer-tree-layer id="provincia_06_online" name="06 - CHIMBORAZO - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_06_online" name="06 - CHIMBORAZO - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="07 - EL ORO" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_07_online" name="07 - EL ORO - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_07_online" name="07 - EL ORO - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="08 - ESMERALDAS" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_08_online" name="08 - ESMERALDAS - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_08_online" name="08 - ESMERALDAS - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="09 - GUAYAS" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_09_online" name="09 - GUAYAS - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_09_online" name="09 - GUAYAS - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="10 - IMBABURA" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_10_online" name="10 - IMBABURA - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_10_online" name="10 - IMBABURA - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="11 - LOJA" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_11_online" name="11 - LOJA - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_11_online" name="11 - LOJA - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="12 - LOS RÍOS" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_12_online" name="12 - LOS RÍOS - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_12_online" name="12 - LOS RÍOS - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="13 - MANABÍ" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_13_online" name="13 - MANABÍ - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_13_online" name="13 - MANABÍ - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="14 - MORONA SANTIAGO" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_14_online" name="14 - MORONA SANTIAGO - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_14_online" name="14 - MORONA SANTIAGO - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="15 - NAPO" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_15_online" name="15 - NAPO - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_15_online" name="15 - NAPO - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="16 - PASTAZA" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_16_online" name="16 - PASTAZA - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_16_online" name="16 - PASTAZA - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="17 - PICHINCHA" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_17_online" name="17 - PICHINCHA - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_17_online" name="17 - PICHINCHA - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="18 - TUNGURAHUA" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_18_online" name="18 - TUNGURAHUA - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_18_online" name="18 - TUNGURAHUA - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="19 - ZAMORA CHINCHIPE" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_19_online" name="19 - ZAMORA CHINCHIPE - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_19_online" name="19 - ZAMORA CHINCHIPE - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="20 - GALÁPAGOS" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_20_online" name="20 - GALÁPAGOS - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_20_online" name="20 - GALÁPAGOS - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="21 - SUCUMBÍOS" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_21_online" name="21 - SUCUMBÍOS - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_21_online" name="21 - SUCUMBÍOS - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="22 - ORELLANA" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_22_online" name="22 - ORELLANA - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_22_online" name="22 - ORELLANA - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="23 - SANTO DOMINGO DE LOS TSÁCHILAS" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_23_online" name="23 - SANTO DOMINGO DE LOS TSÁCHILAS - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_23_online" name="23 - SANTO DOMINGO DE LOS TSÁCHILAS - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+    <layer-tree-group name="24 - SANTA ELENA" expanded="0" checked="Qt::Unchecked">
+      <layer-tree-layer id="provincia_24_online" name="24 - SANTA ELENA - Provincia" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb" />
+      <layer-tree-layer id="cantones_24_online" name="24 - SANTA ELENA - Cantones" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb" />
+    </layer-tree-group>
+  </layer-tree-group>
+  <maplayers>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_01_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>01 - AZUAY - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '01'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_01_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>01 - AZUAY - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '01'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_02_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>02 - BOLÍVAR - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '02'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_02_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>02 - BOLÍVAR - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '02'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_03_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>03 - CAÑAR - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '03'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_03_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>03 - CAÑAR - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '03'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_04_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>04 - CARCHI - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '04'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_04_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>04 - CARCHI - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '04'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_05_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>05 - COTOPAXI - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '05'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_05_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>05 - COTOPAXI - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '05'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_06_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>06 - CHIMBORAZO - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '06'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_06_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>06 - CHIMBORAZO - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '06'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_07_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>07 - EL ORO - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '07'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_07_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>07 - EL ORO - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '07'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_08_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>08 - ESMERALDAS - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '08'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_08_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>08 - ESMERALDAS - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '08'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_09_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>09 - GUAYAS - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '09'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_09_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>09 - GUAYAS - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '09'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_10_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>10 - IMBABURA - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '10'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_10_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>10 - IMBABURA - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '10'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_11_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>11 - LOJA - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '11'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_11_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>11 - LOJA - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '11'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_12_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>12 - LOS RÍOS - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '12'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_12_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>12 - LOS RÍOS - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '12'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_13_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>13 - MANABÍ - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '13'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_13_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>13 - MANABÍ - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '13'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_14_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>14 - MORONA SANTIAGO - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '14'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_14_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>14 - MORONA SANTIAGO - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '14'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_15_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>15 - NAPO - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '15'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_15_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>15 - NAPO - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '15'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_16_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>16 - PASTAZA - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '16'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_16_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>16 - PASTAZA - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '16'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_17_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>17 - PICHINCHA - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '17'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_17_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>17 - PICHINCHA - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '17'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_18_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>18 - TUNGURAHUA - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '18'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_18_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>18 - TUNGURAHUA - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '18'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_19_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>19 - ZAMORA CHINCHIPE - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '19'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_19_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>19 - ZAMORA CHINCHIPE - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '19'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_20_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>20 - GALÁPAGOS - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '20'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_20_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>20 - GALÁPAGOS - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '20'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_21_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>21 - SUCUMBÍOS - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '21'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_21_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>21 - SUCUMBÍOS - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '21'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_22_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>22 - ORELLANA - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '22'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_22_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>22 - ORELLANA - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '22'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_23_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>23 - SANTO DOMINGO DE LOS TSÁCHILAS - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '23'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_23_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>23 - SANTO DOMINGO DE LOS TSÁCHILAS - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '23'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>provincia_24_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>24 - SANTA ELENA - Provincia</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '24'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>cantones_24_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>24 - SANTA ELENA - Cantones</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <subsetString>"DPA_PROVIN" = '24'</subsetString>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+  </maplayers>
+</qlr>

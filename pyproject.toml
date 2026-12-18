@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecuador-dpa-gis"
+version = "1.0.0"
+description = "Paquete estándar de límites de Provincias y Cantones de Ecuador (homologado DPA INEC + Censo MGN26) para QGIS y aplicaciones de escritorio."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = [
+    "geopandas>=0.14",
+    "numpy>=1.23,<2",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ecuador_dpa_gis*"]

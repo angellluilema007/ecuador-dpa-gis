@@ -1,0 +1,31 @@
+<!DOCTYPE qgis-layer-definition>
+<qlr>
+  <layer-tree-group name="Ecuador DPA (GitHub Online)" expanded="1" checked="Qt::Checked">
+    <layer-tree-layer id="ecuador_provincias_online" name="Ecuador — Provincias (24)" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb"/>
+    <layer-tree-layer id="ecuador_cantones_online" name="Ecuador — Cantones (221)" checked="Qt::Checked" providerKey="ogr" source="/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb"/>
+  </layer-tree-group>
+  <maplayers>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>ecuador_provincias_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/provincias.fgb</datasource>
+      <layername>Ecuador — Provincias (24)</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" autoRefreshEnabled="0">
+      <id>ecuador_cantones_online</id>
+      <datasource>/vsicurl/https://raw.githubusercontent.com/angellluilema007/ecuador-dpa-gis/main/data/cantones.fgb</datasource>
+      <layername>Ecuador — Cantones (221)</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <authid>EPSG:4326</authid>
+        </spatialrefsys>
+      </srs>
+    </maplayer>
+  </maplayers>
+</qlr>
